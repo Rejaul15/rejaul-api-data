@@ -1,0 +1,12 @@
+{
+  "v": 2,
+  "alg": "AES-256-GCM",
+  "id": "RAP-OWNR-610B-9190",
+  "note": "REJAUL API Pro - your personal encrypted data. Your password required.",
+  "updated": "2026-12-27T03:42:20.905Z",
+  "iter": 210000,
+  "salt": "ucGUXfMV6/rc/tP+FvrEHQ==",
+  "iv": "fQQ8yXvW4NiluY8h",
+  "tag": "A03eBaAtkyid69nSIaufsw==",
+  "data": "RI7hgOIZvlyJfMlezYFNVWMDi/dgCSEySz6NZEa6xBkQPvB1ZFEAdaXNem32uVdBFFgBUqldlm8rZK/kzV7kMP2dq90+0TDvhT2XvBQVYBEpux4pLvszlSr4dahDIUdWs94HBTSoOKt8HoCIm64EIL/bvzB6mSdSkxSNgpPy44dtWDNQcPNzYL90s+MdqQ7EcFmxC3+sSfwT3Zge8W3OmmK0WK/RpssUQwx1sqE0V/F7bTBp0ZB91b2crqmq52Re9pjdHb/1CQurx3ap2g=="
+}
